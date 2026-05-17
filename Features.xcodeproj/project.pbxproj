@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		C8FC94472F483FC600B46ED5 /* Step.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Step.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C8FC94472F483FC600B46ED5 /* Features.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Features.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		C8FC94482F483FC600B46ED5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C8FC94472F483FC600B46ED5 /* Step.app */,
+				C8FC94472F483FC600B46ED5 /* Features.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C8FC94462F483FC600B46ED5 /* Step */ = {
+		C8FC94462F483FC600B46ED5 /* Features */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C8FC94522F483FC800B46ED5 /* Build configuration list for PBXNativeTarget "Step" */;
+			buildConfigurationList = C8FC94522F483FC800B46ED5 /* Build configuration list for PBXNativeTarget "Features" */;
 			buildPhases = (
 				C8FC94432F483FC600B46ED5 /* Sources */,
 				C8FC94442F483FC600B46ED5 /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				C8FC94492F483FC600B46ED5 /* Step */,
 			);
-			name = Step;
+			name = Features;
 			packageProductDependencies = (
 			);
 			productName = Step;
-			productReference = C8FC94472F483FC600B46ED5 /* Step.app */;
+			productReference = C8FC94472F483FC600B46ED5 /* Features.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -78,14 +78,14 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2620;
-				LastUpgradeCheck = 2620;
+				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					C8FC94462F483FC600B46ED5 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
 			};
-			buildConfigurationList = C8FC94422F483FC600B46ED5 /* Build configuration list for PBXProject "Step" */;
+			buildConfigurationList = C8FC94422F483FC600B46ED5 /* Build configuration list for PBXProject "Features" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C8FC94462F483FC600B46ED5 /* Step */,
+				C8FC94462F483FC600B46ED5 /* Features */,
 			);
 		};
 /* End PBXProject section */
@@ -184,6 +184,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -241,6 +242,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -313,7 +315,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C8FC94422F483FC600B46ED5 /* Build configuration list for PBXProject "Step" */ = {
+		C8FC94422F483FC600B46ED5 /* Build configuration list for PBXProject "Features" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C8FC94502F483FC800B46ED5 /* Debug */,
@@ -322,7 +324,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C8FC94522F483FC800B46ED5 /* Build configuration list for PBXNativeTarget "Step" */ = {
+		C8FC94522F483FC800B46ED5 /* Build configuration list for PBXNativeTarget "Features" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C8FC94532F483FC800B46ED5 /* Debug */,

@@ -1,6 +1,6 @@
 //
-//  StepApp.swift
-//  Step
+//  FeatureApp.swift
+//  Features
 //
 //  Created by Vineeth Kumar G on 20/02/26.
 //
@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct StepApp: App {
+struct FeatureApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ShortsResultCardView(state: .generating)
         }
     }
 }
